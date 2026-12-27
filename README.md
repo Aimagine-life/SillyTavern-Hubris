@@ -10,7 +10,7 @@ Adds **Hubris** to SillyTavern's Chat Completion sources.
 
 ## Requirements
 
-- SillyTavern 1.20.0 or newer. Until that release is out, use the `staging` branch.
+- SillyTavern 1.20.0 or newer.
 - A Hubris API key (starts with `sk-gw-`): <https://hubris.pro/keys>
 
 ## Install
@@ -34,6 +34,7 @@ Adds **Hubris** to SillyTavern's Chat Completion sources.
 ## Good to know
 
 - SillyTavern's own *Reasoning Effort* setting is replaced by the *Reasoning* input above while Hubris is selected.
+- When SillyTavern starts, the extension loads the public model list from `https://api.hubris.pro/v1/models`, even if Hubris is not the selected source. The request carries no key and no chat data; it is used to know which models support reasoning.
 - The extension never stores or reads your key; SillyTavern keeps it in its own secrets storage.
 
 ## Support
